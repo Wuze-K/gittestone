@@ -1,0 +1,9 @@
+git add
+git status 
+git commit -m ""
+git diff 
+git log
+git reset --hard HEAD^
+git reflog
+
+git checkout -- file
