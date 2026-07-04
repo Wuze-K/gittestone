@@ -7,3 +7,5 @@ git reset --hard HEAD^
 git reflog
 
 git checkout -- file
+
+git push origin master
